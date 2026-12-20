@@ -16,7 +16,7 @@ export function Plans() {
             />
           </div>
           <div className="lg:col-span-4 lg:text-right">
-            <span className="border-graphite-500 text-off-dim inline-flex items-center gap-2 rounded-full border px-3 py-1 text-[10px] tracking-[0.25em] uppercase">
+            <span className="border-graphite-500 text-off-dim inline-flex items-center gap-2 rounded-full border px-3 py-1 text-[11px] tracking-[0.25em] uppercase">
               <span className="bg-lime inline-block h-1.5 w-1.5 rounded-full" />
               Preços demonstrativos
             </span>
@@ -36,7 +36,7 @@ export function Plans() {
               }`}
             >
               {p.highlighted && (
-                <span className="bg-ink text-lime absolute top-5 right-5 inline-flex rounded-full px-3 py-1 text-[10px] font-bold tracking-[0.2em] uppercase">
+                <span className="bg-ink text-lime absolute top-5 right-5 inline-flex rounded-full px-3 py-1 text-[11px] font-bold tracking-[0.2em] uppercase">
                   Destaque
                 </span>
               )}
@@ -64,7 +64,7 @@ export function Plans() {
                 </span>
               </div>
               <p
-                className={`mt-1 text-[10px] tracking-[0.25em] uppercase ${
+                className={`mt-1 text-[11px] tracking-[0.25em] uppercase ${
                   p.highlighted ? "text-ink/60" : "text-mute"
                 }`}
               >

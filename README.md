@@ -77,7 +77,7 @@ O script busca cada foto no CDN público do Unsplash e grava em
 ```
 forja-fitness/
 ├── IMAGE_SOURCES.md          # autores, links e licença das fotos
-├── index.html                # metadata, pré-conexão com Google Fonts
+├── index.html                # metadata e fontes locais (public/fonts)
 ├── public/
 │   ├── favicon.svg           # favicon original
 │   └── images/               # fotos licenciadas (download via script)
@@ -168,6 +168,20 @@ tokens em texto plano** — o fluxo oficial do CLI já cuida disso.
 
 ## Licença
 
-Código deste projeto: uso livre em portfólio.
-Fotografias: **Licença Unsplash** (créditos em `IMAGE_SOURCES.md`).
-Marca FORJA FITNESS: **fictícia**, sem representação comercial.
+- **Código próprio:** © Lucas Rafael Vilela — **todos os direitos reservados**. O código pode ser lido como
+  demonstração de portfólio, mas não há licença de uso, cópia ou redistribuição.
+- **Bibliotecas de terceiros:** licenças MIT, ISC e 0BSD; textos integrais em `public/THIRD_PARTY_NOTICES.txt`
+  (acompanha o build).
+- **Fontes (Anton e Inter):** SIL Open Font License 1.1; servidas localmente a partir de `public/fonts/`, com o texto de
+  cada licença em `public/fonts/OFL-*.txt`. O site não faz requisições ao Google Fonts.
+- **Fotografias:** Licença Unsplash (autores e páginas em `IMAGE_SOURCES.md`); não são cobertas pelos direitos do
+  código.
+- **Marca FORJA FITNESS:** fictícia, criada para portfólio, sem representação comercial.
+
+## Capturas (versão revisada, branch `portfolio`)
+
+| Celular (375 px) | Tablet (768 px) | Desktop (1440 px) |
+|---|---|---|
+| ![375](docs/screenshots/375_inicio.png) | ![768](docs/screenshots/768_inicio.png) | ![1440](docs/screenshots/1440_inicio.png) |
+
+> **Demonstração própria.** Marca fictícia, criada para portfólio. Nenhum serviço é prestado e nenhum dado é enviado para servidor.

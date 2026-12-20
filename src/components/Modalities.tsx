@@ -47,7 +47,7 @@ export function Modalities() {
                     decoding="async"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-graphite via-graphite/40 to-transparent" />
-                  <span className="border-off/20 bg-ink/60 text-off absolute top-4 left-4 inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-[10px] tracking-[0.2em] uppercase backdrop-blur">
+                  <span className="border-off/20 bg-ink/60 text-off absolute top-4 left-4 inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-[11px] tracking-[0.2em] uppercase backdrop-blur">
                     <Icon size={12} className="text-lime" />
                     {m.tag}
                   </span>

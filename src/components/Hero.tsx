@@ -27,7 +27,7 @@ export function Hero() {
           <div className="relative lg:col-span-7">
             <motion.p
               {...fadeUp(0)}
-              className="text-mute mb-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-[10px] tracking-[0.25em] uppercase md:text-xs md:tracking-[0.3em]"
+              className="text-mute mb-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-[11px] tracking-[0.25em] uppercase md:text-xs md:tracking-[0.3em]"
             >
               <span className="bg-lime inline-block h-px w-10" />
               <span>Edição 2026</span>
@@ -43,7 +43,8 @@ export function Hero() {
               <br />
               melhor
               <br />
-              <span className="relative inline-block">
+              {/* margem só nesta linha: o til do "Ã" (Anton) invadia a linha de cima com entrelinha 0.9 */}
+              <span className="relative mt-[0.22em] inline-block">
                 versão
                 <span
                   aria-hidden="true"
@@ -91,19 +92,19 @@ export function Hero() {
               className="border-graphite-500/70 text-off-dim mt-14 grid grid-cols-3 gap-4 border-t pt-6 text-sm sm:gap-6"
             >
               <div>
-                <dt className="text-mute text-[9px] tracking-[0.14em] uppercase sm:text-xs sm:tracking-[0.2em]">
+                <dt className="text-mute text-[11px] tracking-[0.14em] uppercase sm:text-xs sm:tracking-[0.2em]">
                   Modalidades
                 </dt>
                 <dd className="h-display text-off mt-2 text-3xl">03</dd>
               </div>
               <div>
-                <dt className="text-mute text-[9px] tracking-[0.14em] uppercase sm:text-xs sm:tracking-[0.2em]">
+                <dt className="text-mute text-[11px] tracking-[0.14em] uppercase sm:text-xs sm:tracking-[0.2em]">
                   Planos
                 </dt>
                 <dd className="h-display text-off mt-2 text-3xl">03</dd>
               </div>
               <div>
-                <dt className="text-mute text-[9px] tracking-[0.14em] uppercase sm:text-xs sm:tracking-[0.2em]">
+                <dt className="text-mute text-[11px] tracking-[0.14em] uppercase sm:text-xs sm:tracking-[0.2em]">
                   Promessas
                 </dt>
                 <dd className="h-display text-off mt-2 text-3xl">00</dd>
@@ -130,7 +131,7 @@ export function Hero() {
               <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-ink/80 to-transparent" />
               <div className="absolute right-5 bottom-5 left-5 flex items-end justify-between">
                 <div>
-                  <p className="text-mute text-[10px] tracking-[0.3em] uppercase">
+                  <p className="text-mute text-[11px] tracking-[0.3em] uppercase">
                     Ficha 001
                   </p>
                   <p className="h-display text-off text-2xl">
@@ -149,7 +150,7 @@ export function Hero() {
               transition={{ duration: 0.6, delay: 0.3 }}
               className="border-graphite-500/80 bg-ink/90 absolute -bottom-6 -left-5 hidden rounded-sm border p-4 shadow-2xl md:block lg:-left-10"
             >
-              <p className="text-mute text-[10px] tracking-[0.3em] uppercase">
+              <p className="text-mute text-[11px] tracking-[0.3em] uppercase">
                 Hoje
               </p>
               <p className="text-off mt-1 max-w-[11rem] text-sm leading-snug">
